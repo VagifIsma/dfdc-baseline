@@ -1,6 +1,8 @@
 # DFDC · Source-grouped baseline
 
-A private experiment from the [DFDC preprocessing project](https://github.com/VagifIsma/dfdc-frame-extractor). Can simple image statistics separate original videos from edited versions when the source video is held out?
+An experimental classifier prototype from the [DFDC preprocessing project](https://github.com/VagifIsma/dfdc-frame-extractor). Can simple image statistics separate original videos from edited versions when the source video is held out?
+
+No trained weights or video data are included. The evaluation below is near chance.
 
 ## Reproduce
 
